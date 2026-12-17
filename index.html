@@ -9,25 +9,19 @@
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="custom.css">
 
-    <style>
-        .navbar {
-            background-color: #343a40;
-        }
-
-        .card {
-            margin-bottom: 20px;
-        }
-    </style>
 </head>
 
 <body>
 
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container-fluid">
 
-            <a class="navbar-brand" href="#home">StayFinder PG</a>
+            <a class="navbar-brand fw-bold" href="#home">
+                StayFinder PG
+            </a>
 
             <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
@@ -41,6 +35,7 @@
 
             <div class="collapse navbar-collapse" id="navbarMenu">
                 <ul class="navbar-nav ms-auto">
+
                     <li class="nav-item">
                         <a class="nav-link active" href="#home">Home</a>
                     </li>
@@ -52,6 +47,7 @@
                     <li class="nav-item">
                         <a class="nav-link" href="#contact">Contact</a>
                     </li>
+
                 </ul>
             </div>
 
@@ -61,9 +57,11 @@
     <!-- Main Container -->
     <div class="container" id="home">
 
-        <h1>Welcome to StayFinder PG</h1>
+        <h1 class="display-5 fw-bold text-center text-primary mt-4">
+            Welcome to StayFinder PG
+        </h1>
 
-        <p>
+        <p class="lead text-center text-secondary">
             StayFinder PG helps students and working professionals
             find comfortable, affordable and safe paying guest
             accommodations near their colleges and workplaces.
@@ -74,7 +72,6 @@
         <!-- Carousel -->
         <div id="pgCarousel" class="carousel slide mb-4">
 
-            <!-- Indicators -->
             <div class="carousel-indicators">
 
                 <button type="button"
@@ -99,45 +96,37 @@
 
             </div>
 
-            <!-- Slides -->
             <div class="carousel-inner">
 
                 <div class="carousel-item active">
-                    <img src="slide1.jpg"
-                        class="d-block w-100"
-                        alt="Comfortable PG Room">
+                    <img src="slide1.jpg" class="d-block w-100" alt="Comfortable PG Room">
 
                     <div class="carousel-caption">
-                        <h5>Comfortable Stay</h5>
+                        <h5 class="fw-bold">Comfortable Stay</h5>
                         <p>Feel at home, wherever you are.</p>
                     </div>
                 </div>
 
                 <div class="carousel-item">
-                    <img src="slide2.jpg"
-                        class="d-block w-100"
-                        alt="Modern PG Accommodation">
+                    <img src="slide2.jpg" class="d-block w-100" alt="Modern PG Room">
 
                     <div class="carousel-caption">
-                        <h5>Modern Living</h5>
+                        <h5 class="fw-bold">Modern Living</h5>
                         <p>Enjoy a peaceful and beautiful room.</p>
                     </div>
                 </div>
 
                 <div class="carousel-item">
-                    <img src="slide3.jpg"
-                        class="d-block w-100"
-                        alt="Affordable PG Room">
+                    <img src="slide3.jpg" class="d-block w-100" alt="Affordable PG Room">
 
                     <div class="carousel-caption">
-                        <h5>Affordable Rooms</h5>
+                        <h5 class="fw-bold">Affordable Rooms</h5>
                         <p>Find your perfect place to stay.</p>
                     </div>
                 </div>
 
             </div>
 
-            <!-- Previous Button -->
             <button class="carousel-control-prev"
                 type="button"
                 data-bs-target="#pgCarousel"
@@ -147,7 +136,6 @@
                 <span class="visually-hidden">Previous</span>
             </button>
 
-            <!-- Next Button -->
             <button class="carousel-control-next"
                 type="button"
                 data-bs-target="#pgCarousel"
@@ -163,7 +151,7 @@
         <div class="row mt-4">
 
             <div class="col-md-3">
-                <h3>Filters</h3>
+                <h3 class="fw-bold text-dark">Filters</h3>
 
                 <p>City</p>
                 <p>Rent range</p>
@@ -171,20 +159,25 @@
                 <p>Sharing</p>
             </div>
 
-            <div class="col-md-9" id="listings">
+            <div class="col-md-9 py-4" id="listings">
 
-                <h3>PG Listings</h3>
+                <h3 class="fw-bold text-primary mb-3">
+                    PG Listings
+                </h3>
 
                 <div class="row">
 
                     <!-- Card 1 -->
                     <div class="col-12 col-sm-6 col-lg-4">
-                        <div class="card">
+                        <div class="card mb-3">
                             <img src="room.jpg" class="card-img-top" alt="PG Room">
+
                             <div class="card-body">
-                                <h5 class="card-title">Sunshine PG</h5>
-                                <p class="card-text">
-                                    City: Surat<br>
+                                <h5 class="card-title fw-bold">Sunshine PG</h5>
+                                <p class="card-text text-secondary">
+                                    City: Surat
+                                </p>
+                                <p class="fw-bold text-primary">
                                     Rent: ₹5,000
                                 </p>
                                 <a href="#contact" class="btn btn-primary">View</a>
@@ -194,12 +187,15 @@
 
                     <!-- Card 2 -->
                     <div class="col-12 col-sm-6 col-lg-4">
-                        <div class="card">
+                        <div class="card mb-3">
                             <img src="room.jpg" class="card-img-top" alt="PG Room">
+
                             <div class="card-body">
-                                <h5 class="card-title">Royal Stay PG</h5>
-                                <p class="card-text">
-                                    City: Ahmedabad<br>
+                                <h5 class="card-title fw-bold">Royal Stay PG</h5>
+                                <p class="card-text text-secondary">
+                                    City: Ahmedabad
+                                </p>
+                                <p class="fw-bold text-primary">
                                     Rent: ₹7,000
                                 </p>
                                 <a href="#contact" class="btn btn-primary">View</a>
@@ -209,12 +205,15 @@
 
                     <!-- Card 3 -->
                     <div class="col-12 col-sm-6 col-lg-4">
-                        <div class="card">
+                        <div class="card mb-3">
                             <img src="room.jpg" class="card-img-top" alt="PG Room">
+
                             <div class="card-body">
-                                <h5 class="card-title">Comfort Home PG</h5>
-                                <p class="card-text">
-                                    City: Vadodara<br>
+                                <h5 class="card-title fw-bold">Comfort Home PG</h5>
+                                <p class="card-text text-secondary">
+                                    City: Vadodara
+                                </p>
+                                <p class="fw-bold text-primary">
                                     Rent: ₹8,000
                                 </p>
                                 <a href="#contact" class="btn btn-primary">View</a>
@@ -224,12 +223,15 @@
 
                     <!-- Card 4 -->
                     <div class="col-12 col-sm-6 col-lg-4">
-                        <div class="card">
+                        <div class="card mb-3">
                             <img src="room.jpg" class="card-img-top" alt="PG Room">
+
                             <div class="card-body">
-                                <h5 class="card-title">Happy Living PG</h5>
-                                <p class="card-text">
-                                    City: Surat<br>
+                                <h5 class="card-title fw-bold">Happy Living PG</h5>
+                                <p class="card-text text-secondary">
+                                    City: Surat
+                                </p>
+                                <p class="fw-bold text-primary">
                                     Rent: ₹4,500
                                 </p>
                                 <a href="#contact" class="btn btn-primary">View</a>
@@ -239,12 +241,15 @@
 
                     <!-- Card 5 -->
                     <div class="col-12 col-sm-6 col-lg-4">
-                        <div class="card">
+                        <div class="card mb-3">
                             <img src="room.jpg" class="card-img-top" alt="PG Room">
+
                             <div class="card-body">
-                                <h5 class="card-title">Green Villa PG</h5>
-                                <p class="card-text">
-                                    City: Rajkot<br>
+                                <h5 class="card-title fw-bold">Green Villa PG</h5>
+                                <p class="card-text text-secondary">
+                                    City: Rajkot
+                                </p>
+                                <p class="fw-bold text-primary">
                                     Rent: ₹10,000
                                 </p>
                                 <a href="#contact" class="btn btn-primary">View</a>
@@ -254,12 +259,15 @@
 
                     <!-- Card 6 -->
                     <div class="col-12 col-sm-6 col-lg-4">
-                        <div class="card">
+                        <div class="card mb-3">
                             <img src="room.jpg" class="card-img-top" alt="PG Room">
+
                             <div class="card-body">
-                                <h5 class="card-title">Dream House PG</h5>
-                                <p class="card-text">
-                                    City: Ahmedabad<br>
+                                <h5 class="card-title fw-bold">Dream House PG</h5>
+                                <p class="card-text text-secondary">
+                                    City: Ahmedabad
+                                </p>
+                                <p class="fw-bold text-primary">
                                     Rent: ₹12,000
                                 </p>
                                 <a href="#contact" class="btn btn-primary">View</a>
@@ -272,64 +280,97 @@
 
         </div>
 
-<!-- Enquiry Form -->
-<div class="mt-5 mb-4">
+        <!-- Enquiry Form -->
+        <div class="p-4 bg-light mb-4">
 
-    <h3>PG Enquiry Form</h3>
+            <h3 class="fw-bold text-primary">
+                PG Enquiry Form
+            </h3>
 
-    <form>
+            <form>
 
-        <!-- Name -->
-        <div class="mb-3">
-            <label for="name" class="form-label">Student Name</label>
-            <input type="text" class="form-control"
-                id="name" placeholder="Enter your name">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Student Name</label>
+                    <input type="text" class="form-control"
+                        id="name" placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">Parent Email</label>
+                    <input type="email" class="form-control"
+                        id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="city" class="form-label">Select City</label>
+
+                    <select class="form-select" id="city">
+                        <option selected disabled>Choose your city</option>
+                        <option>Ahmedabad</option>
+                        <option>Surat</option>
+                        <option>Vadodara</option>
+                        <option>Rajkot</option>
+                    </select>
+                </div>
+
+                <div class="mb-3 form-check">
+                    <input type="checkbox" class="form-check-input" id="agree">
+
+                    <label class="form-check-label" for="agree">
+                        I agree to be contacted
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Submit Enquiry
+                </button>
+
+            </form>
+
         </div>
-
-        <!-- Email -->
-        <div class="mb-3">
-            <label for="email" class="form-label">Parent Email</label>
-            <input type="email" class="form-control"
-                id="email" placeholder="Enter your email" required>
-        </div>
-
-        <!-- City -->
-        <div class="mb-3">
-            <label for="city" class="form-label">Select City</label>
-            <select class="form-select" id="city">
-                <option selected disabled>Choose your city</option>
-                <option>Ahmedabad</option>
-                <option>Surat</option>
-                <option>Vadodara</option>
-                <option>Rajkot</option>
-            </select>
-        </div>
-
-        <!-- Checkbox -->
-        <div class="mb-3 form-check">
-            <input type="checkbox" class="form-check-input"
-                id="agree">
-            <label class="form-check-label" for="agree">
-                I agree to be contacted
-            </label>
-        </div>
-
-        <!-- Submit Button -->
-        <button type="submit" class="btn btn-primary">
-            Submit Enquiry
-        </button>
-
-    </form>
-
-</div>
 
         <!-- Contact -->
-        <div id="contact" class="mt-4">
-            <h3>Contact</h3>
+        <div id="contact" class="mt-4 text-center bg-dark text-white p-3">
+            <h3 class="fw-bold">Contact</h3>
             <p>Contact StayFinder PG for accommodation information.</p>
         </div>
 
     </div>
+
+<!-- Website Footer -->
+<footer class="site-footer">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <!-- About Column -->
+            <div class="col-md-4">
+                <h5>About</h5>
+                <p>StayFinder PG offers comfortable rooms.</p>
+                <p>Find your perfect place to stay.</p>
+            </div>
+
+            <!-- Areas Column -->
+            <div class="col-md-4">
+                <h5>Areas</h5>
+                <p>Ahmedabad and Surat</p>
+                <p>Vadodara and Rajkot</p>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="col-md-4">
+                <h5>Contact</h5>
+                <p>Email: stayfinder@gmail.com</p>
+                <p>Phone: 9876543210</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
 
     <!-- Bootstrap JavaScript Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
