@@ -23,3 +23,41 @@
     color: white;
     padding: 30px 0;
 }
+
+/* Active Navbar Link */
+.navbar .nav-link.active {
+    border-bottom: 3px solid #D97706;
+}
+
+/* Responsive Design Fixes */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.carousel img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.card {
+    max-width: 100%;
+}
+
+.site-footer {
+    width: 100%;
+    max-width: 100%;
+}
+
+.navbar .nav-link.active {
+    border-bottom: 3px solid #D97706;
+}
